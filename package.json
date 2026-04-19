@@ -1,0 +1,14 @@
+{
+  "name": "p2p-stream",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && npm install && node src/index.js",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npx vite --host 0.0.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

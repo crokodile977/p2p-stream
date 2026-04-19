@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-dark-900 text-white font-sans; }
+  input, textarea, select { @apply bg-dark-700 border border-dark-600 rounded-lg px-3 py-2 text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition-colors; }
+}
+
+@layer components {
+  .btn { @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand-500 hover:bg-brand-600 text-white; }
+  .btn-ghost { @apply btn border border-dark-600 hover:border-brand-500 hover:text-brand-500; }
+  .card { @apply bg-dark-800 rounded-xl border border-dark-700; }
+  .badge-live { @apply inline-flex items-center gap-1 bg-live text-white text-xs font-bold px-2 py-0.5 rounded-full uppercase tracking-wider; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1a1a1a; }
+::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
